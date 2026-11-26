@@ -38,3 +38,4 @@ CVE-2026-156328.patch
 CVE-2026-156327.patch
 CVE-2026-156330.patch
 CVE-2026-156329.patch
+56-WAL-reset.patch

@@ -4,6 +4,11 @@ sqlite3 (3.46.1-8deepin7) unstable; urgency=medium
     optimization and authorization callbacks   Upstream:
     https://github.com/sqlite/sqlite/commit/6ae99493992cd05bcbae9734d697
     4d2405070593
+  * fix(cve): CVE-2026-145576 (medium) - Fix the zipfile extension so
+    that ZIP archives containing files whose names contain embedded \000
+    bytes do not cause problems   Upstream:
+    https://github.com/sqlite/sqlite/commit/1cd9eb3811e48f7e01474608500b
+    789e5b8bf6bc
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 08 Dec 2026 13:02:30 +0800
 

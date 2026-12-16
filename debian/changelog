@@ -9,6 +9,11 @@ sqlite3 (3.46.1-8deepin7) unstable; urgency=medium
     bytes do not cause problems   Upstream:
     https://github.com/sqlite/sqlite/commit/1cd9eb3811e48f7e01474608500b
     789e5b8bf6bc
+  * fix(cve): CVE-2026-119586 (unknown) - The .recover command now omits
+    extraneous text found at the end of the sqlite_schema.sql field.
+    Upstream:
+    https://github.com/sqlite/sqlite/commit/ccfe1dfde637fcb4da93ad07dbd2
+    13f83606bde0
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 08 Dec 2026 13:02:30 +0800
 

@@ -9,11 +9,12 @@ sqlite3 (3.46.1-8deepin8) unstable; urgency=medium
     bytes do not cause problems   Upstream:
     https://github.com/sqlite/sqlite/commit/1cd9eb3811e48f7e01474608500b
     789e5b8bf6bc
-  * fix(cve): CVE-2026-119586 (high) - The .recover and .dump commands
-    now omit extraneous text at the end of the sqlite_schema.sql field,
-    filter out non-CREATE entries, and escape error messages embedded in
-    SQL comments, so attacker-planted dot-commands cannot be smuggled
-    into generated recovery/dump scripts.   Upstream:
+  * fix(cve): CVE-2026-119586 (high) - The .recover, .dump and .schema
+    commands now omit extraneous text at the end of the sqlite_schema.sql
+    field, filter out non-CREATE entries, close unterminated SQL
+    constructs, and escape error messages embedded in SQL comments, so
+    attacker-planted dot-commands cannot be smuggled into generated
+    recovery/dump scripts.   Upstream:
     https://github.com/sqlite/sqlite/commit/57e46429fe7385f868e8684b9116
     6803143aa0c4
     https://github.com/sqlite/sqlite/commit/ccfe1dfde637fcb4da93ad07dbd2
@@ -22,6 +23,10 @@ sqlite3 (3.46.1-8deepin8) unstable; urgency=medium
     33683255f7ead
     https://github.com/sqlite/sqlite/commit/40ef50378c7a47567ab6d9ce54
     401e5a6244cb93
+    https://github.com/sqlite/sqlite/commit/6f9d43469b47de16a198e114e0a0
+    37a069dba69c
+    https://github.com/sqlite/sqlite/commit/d26214a6fec968f30cfcb9de0fc6
+    5d57f38287f4
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 18 Dec 2026 09:45:00 +0800
 

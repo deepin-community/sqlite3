@@ -14,7 +14,9 @@ sqlite3 (3.46.1-8deepin8) unstable; urgency=medium
     field, filter out non-CREATE entries, close unterminated SQL
     constructs, and escape error messages embedded in SQL comments, so
     attacker-planted dot-commands cannot be smuggled into generated
-    recovery/dump scripts.   Upstream:
+    recovery/dump scripts.  The .recover command now only outputs objects
+    that it actually created, using the SQL that SQLite stored in
+    sqlite_schema.   Upstream:
     https://github.com/sqlite/sqlite/commit/57e46429fe7385f868e8684b9116
     6803143aa0c4
     https://github.com/sqlite/sqlite/commit/ccfe1dfde637fcb4da93ad07dbd2
@@ -27,6 +29,10 @@ sqlite3 (3.46.1-8deepin8) unstable; urgency=medium
     37a069dba69c
     https://github.com/sqlite/sqlite/commit/d26214a6fec968f30cfcb9de0fc6
     5d57f38287f4
+    https://github.com/sqlite/sqlite/commit/b6aa64b9b06e6630533da579775
+    d209b9586b9dd
+    https://github.com/sqlite/sqlite/commit/77fe55c3de5c3a8585a2b1613ef
+    9cdf7017b7ec5
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 18 Dec 2026 09:45:00 +0800
 

@@ -1207,6 +1207,7 @@ libsqlite3.so.0 libsqlite3-0 #MINVER#
  sqlite3_get_table@Base 3.5.9
  sqlite3_global_recover@Base 3.5.9
  sqlite3_hard_heap_limit64@Base 3.30.1+fossil191229
+ sqlite3_incomplete@Base 3.46.1-8deepin8
  sqlite3_initialize@Base 3.6.0
  sqlite3_interrupt@Base 3.5.9
  sqlite3_is_interrupted@Base 3.42.0
@@ -1311,6 +1312,7 @@ libsqlite3.so.0 libsqlite3-0 #MINVER#
  sqlite3_str_length@Base 3.24.0
  sqlite3_str_new@Base 3.24.0
  sqlite3_str_reset@Base 3.24.0
+ sqlite3_str_truncate@Base 3.46.1-8deepin8
  sqlite3_str_value@Base 3.24.0
  sqlite3_str_vappendf@Base 3.24.0
  sqlite3_strglob@Base 3.7.17

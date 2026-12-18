@@ -1,4 +1,4 @@
-sqlite3 (3.46.1-8deepin7) unstable; urgency=medium
+sqlite3 (3.46.1-8deepin8) unstable; urgency=medium
 
   * fix(cve): CVE-2026-145577 (low) - Fix a problem with the xfer
     optimization and authorization callbacks   Upstream:
@@ -9,13 +9,21 @@ sqlite3 (3.46.1-8deepin7) unstable; urgency=medium
     bytes do not cause problems   Upstream:
     https://github.com/sqlite/sqlite/commit/1cd9eb3811e48f7e01474608500b
     789e5b8bf6bc
-  * fix(cve): CVE-2026-119586 (unknown) - The .recover command now omits
-    extraneous text found at the end of the sqlite_schema.sql field.
-    Upstream:
+  * fix(cve): CVE-2026-119586 (high) - The .recover and .dump commands
+    now omit extraneous text at the end of the sqlite_schema.sql field,
+    filter out non-CREATE entries, and escape error messages embedded in
+    SQL comments, so attacker-planted dot-commands cannot be smuggled
+    into generated recovery/dump scripts.   Upstream:
+    https://github.com/sqlite/sqlite/commit/57e46429fe7385f868e8684b9116
+    6803143aa0c4
     https://github.com/sqlite/sqlite/commit/ccfe1dfde637fcb4da93ad07dbd2
     13f83606bde0
+    https://github.com/sqlite/sqlite/commit/bf181220a009b89d782cf6bf9a9
+    33683255f7ead
+    https://github.com/sqlite/sqlite/commit/40ef50378c7a47567ab6d9ce54
+    401e5a6244cb93
 
- -- deepin-ci-robot <packages@deepin.org>  Tue, 08 Dec 2026 13:02:30 +0800
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 18 Dec 2026 09:45:00 +0800
 
 sqlite3 (3.46.1-8deepin6) unstable; urgency=medium
 

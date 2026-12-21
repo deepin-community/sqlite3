@@ -10,6 +10,10 @@ sqlite3 (3.46.1-8deepin9) unstable; urgency=medium
     Upstream:
     https://github.com/sqlite/sqlite/commit/5fcc3da9d353f49c8e1a4c59b2b4
     c8aa8587b57d
+  * fix(cve): CVE-2026-156334 (unknown) - Avoid a division by zero in
+    fts3 that could occur when processing corrupt records   Upstream:
+    https://github.com/sqlite/sqlite/commit/d0c118d9235e3facb483eb091966
+    5fa5a867660b
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 08:08:52 +0800
 

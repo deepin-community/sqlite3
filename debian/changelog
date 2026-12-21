@@ -18,6 +18,11 @@ sqlite3 (3.46.1-8deepin9) unstable; urgency=medium
     follow an OOM error in fts3.   Upstream:
     https://github.com/sqlite/sqlite/commit/d60b63001e728dc68e255384c82e
     0e90c6ae0718
+  * fix(cve): CVE-2026-156328 (unknown) - Detect a corrupt data
+    structure earlier in some cases to avoid a stack overflow in the
+    rtree module.   Upstream:
+    https://github.com/sqlite/sqlite/commit/7bc8f5b4229500618e568e3e1f83
+    b4c9ef9113ab.patch
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 08:08:52 +0800
 

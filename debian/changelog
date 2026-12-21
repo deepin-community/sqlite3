@@ -5,6 +5,10 @@ sqlite3 (3.46.1-8deepin10) unstable; urgency=medium
     Upstream:
     https://github.com/sqlite/sqlite/commit/8e878f8774f0280a7eb62c50f87d
     904c8896daf2
+  * fix(cve): CVE-2026-156329 (unknown) - Fix uncontrolled recursion in
+    execSql() in src/vacuum.c (CVE-2026-156329)   Upstream:
+    https://github.com/sqlite/sqlite/commit/7379e9243411a79b413267cb2420
+    cdf38b49743e
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 19:21:54 +0800
 

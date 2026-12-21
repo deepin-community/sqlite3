@@ -5,6 +5,11 @@ sqlite3 (3.46.1-8deepin9) unstable; urgency=medium
     Upstream:
     https://github.com/sqlite/sqlite/commit/c490851f1c38d0366870d0e1befb
     df1028219f8b
+  * fix(cve): CVE-2026-156331 (unknown) - Adjust the RIGHT JOIN limit
+    added by [003ed951d85416da] so that it does not cause a memory leak.
+    Upstream:
+    https://github.com/sqlite/sqlite/commit/5fcc3da9d353f49c8e1a4c59b2b4
+    c8aa8587b57d
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 08:08:52 +0800
 

@@ -14,6 +14,10 @@ sqlite3 (3.46.1-8deepin9) unstable; urgency=medium
     fts3 that could occur when processing corrupt records   Upstream:
     https://github.com/sqlite/sqlite/commit/d0c118d9235e3facb483eb091966
     5fa5a867660b
+  * fix(cve): CVE-2026-156333 (unknown) - Avoid a memory leak that could
+    follow an OOM error in fts3.   Upstream:
+    https://github.com/sqlite/sqlite/commit/d60b63001e728dc68e255384c82e
+    0e90c6ae0718
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 08:08:52 +0800
 

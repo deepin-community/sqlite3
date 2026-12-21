@@ -23,6 +23,12 @@ sqlite3 (3.46.1-8deepin9) unstable; urgency=medium
     rtree module.   Upstream:
     https://github.com/sqlite/sqlite/commit/7bc8f5b4229500618e568e3e1f83
     b4c9ef9113ab.patch
+  * fix(cve): CVE-2026-156327 (unknown) - In the sha1.c extension,
+    always call sqlite3_column_bytes() after sqlite3_column_text() or
+    sqlite3_column_blob(), in case an OOM or other error occurs.
+    Upstream:
+    https://github.com/sqlite/sqlite/commit/5264ae4cb8801292772bdb08851a
+    a5f66260931b
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 08:08:52 +0800
 

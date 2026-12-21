@@ -1,3 +1,13 @@
+sqlite3 (3.46.1-8deepin9) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-156335 (unknown) - Skip hidden columns when
+    locating the rowid value in an INSERT with no column list
+    Upstream:
+    https://github.com/sqlite/sqlite/commit/c490851f1c38d0366870d0e1befb
+    df1028219f8b
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 08:08:52 +0800
+
 sqlite3 (3.46.1-8deepin8) unstable; urgency=medium
 
   * fix(cve): CVE-2026-145577 (low) - Fix a problem with the xfer

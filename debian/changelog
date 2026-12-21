@@ -1,3 +1,13 @@
+sqlite3 (3.46.1-8deepin10) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-156330 (unknown) - Fix a memory leak in fts5 that
+    could occur if a MATCH expression exceeds the maximum allowed depth.
+    Upstream:
+    https://github.com/sqlite/sqlite/commit/8e878f8774f0280a7eb62c50f87d
+    904c8896daf2
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 19:21:54 +0800
+
 sqlite3 (3.46.1-8deepin9) unstable; urgency=medium
 
   * fix(cve): CVE-2026-156335 (unknown) - Skip hidden columns when

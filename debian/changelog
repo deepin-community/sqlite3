@@ -1,3 +1,23 @@
+sqlite3 (3.46.1-8deepin11) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-159503 (medium) - Fix a buffer overread that
+    could follow an OOM in the session module.   Upstream:
+    https://github.com/sqlite/sqlite/commit/5e030c441d3597354f053180532a
+    46970a401b77
+  * fix(cve): CVE-2026-159502 (medium) - Count FROM-clause subqueries
+    toward the SQLITE_LIMIT_EXPR_DEPTH nesting limit   Upstream:
+    https://github.com/sqlite/sqlite/commit/bb144c77ba6af174b41eff9bce8c
+    804f9dda9aa3
+  * fix(cve): CVE-2026-159504 (medium) - In FTS5, report an OOM that
+    occurs while building the position-list blob for an ORDER BY rank
+    query, instead of storing a truncated blob in the sorter. Do not
+    cache a partial instance array after an error, and do not let
+    snippet() overwrite an error returned by xInstCount().   Upstream:
+    https://github.com/sqlite/sqlite/commit/8f1b2bcb9a13fd602ace80a8f256
+    c7ce74b40dd5
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 25 Dec 2026 12:04:57 +0800
+
 sqlite3 (3.46.1-8deepin10) unstable; urgency=medium
 
   * fix(cve): CVE-2026-156330 (low) - Fix a memory leak in fts5 that

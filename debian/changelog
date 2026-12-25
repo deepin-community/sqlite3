@@ -15,6 +15,10 @@ sqlite3 (3.46.1-8deepin11) unstable; urgency=medium
     snippet() overwrite an error returned by xInstCount().   Upstream:
     https://github.com/sqlite/sqlite/commit/8f1b2bcb9a13fd602ace80a8f256
     c7ce74b40dd5
+  * fix(cve): CVE-2026-159452 (high) - Fix another buffer overrun when
+    processing corrupt records in fts5   Upstream:
+    https://github.com/sqlite/sqlite/commit/fce5d43893053024c604670a0d84
+    c45a373bff37
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 25 Dec 2026 12:04:57 +0800
 

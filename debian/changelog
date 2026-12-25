@@ -4,6 +4,10 @@ sqlite3 (3.46.1-8deepin11) unstable; urgency=medium
     could follow an OOM in the session module.   Upstream:
     https://github.com/sqlite/sqlite/commit/5e030c441d3597354f053180532a
     46970a401b77
+  * fix(cve): CVE-2026-159502 (medium) - Count FROM-clause subqueries
+    toward the SQLITE_LIMIT_EXPR_DEPTH nesting limit   Upstream:
+    https://github.com/sqlite/sqlite/commit/bb144c77ba6af174b41eff9bce8c
+    804f9dda9aa3
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 25 Dec 2026 12:04:57 +0800
 

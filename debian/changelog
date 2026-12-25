@@ -1,3 +1,12 @@
+sqlite3 (3.46.1-8deepin11) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-159503 (medium) - Fix a buffer overread that
+    could follow an OOM in the session module.   Upstream:
+    https://github.com/sqlite/sqlite/commit/5e030c441d3597354f053180532a
+    46970a401b77
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 25 Dec 2026 12:04:57 +0800
+
 sqlite3 (3.46.1-8deepin10) unstable; urgency=medium
 
   * fix(cve): CVE-2026-156330 (low) - Fix a memory leak in fts5 that

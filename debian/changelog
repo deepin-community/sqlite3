@@ -19,6 +19,10 @@ sqlite3 (3.46.1-8deepin11) unstable; urgency=medium
     processing corrupt records in fts5   Upstream:
     https://github.com/sqlite/sqlite/commit/fce5d43893053024c604670a0d84
     c45a373bff37
+  * fix(cve): CVE-2026-159453 (medium) - pager: Do not write the super-
+    journal name into the journal of a TEMP database   Upstream:
+    https://github.com/sqlite/sqlite/commit/f44e342908fef5267d5d092fdd86
+    3230f8574838
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 25 Dec 2026 12:04:57 +0800
 

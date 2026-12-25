@@ -29,6 +29,11 @@ sqlite3 (3.46.1-8deepin12) unstable; urgency=medium
     Upstream:
     https://github.com/sqlite/sqlite/commit/5f41e81ce3ad3ce5997c0242049a
     ac333e7e4b9a
+  * fix(cve): CVE-2026-159450 (medium) - Fix a heap buffer over-read bug
+    in the sorter reference handling for WITHOUT ROWID tables with
+    composite primary keys.   Upstream:
+    https://github.com/sqlite/sqlite/commit/07c55dd5c2cbd0bb217936991429
+    9a0b0e4853c6
 
  -- lichenggang <lichenggang@uniontech.com>  Fri, 25 Dec 2026 15:46:36 +0800
 
